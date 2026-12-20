@@ -1,6 +1,5 @@
 const categoryModel = require('../models/categoryModel');
 const categoryValidator = require('../validators/categoryValidator');
-const { validationResult } = require('../middleware/validation');
 const { sendSuccess, sendError } = require('../utils/http');
 const asyncHandler = require('../utils/asyncHandler');
 
@@ -50,4 +49,4 @@ const remove = asyncHandler(async (req, res) => {
   return sendSuccess(res, 200, 'Category deleted.');
 });
 
-module.exports = { list, getById, create, update, remove, validationResult };
+module.exports = { list, getById, create, update, remove };

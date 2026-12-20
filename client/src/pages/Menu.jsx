@@ -1,7 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import PageHeader from '../components/common/PageHeader.jsx';
 import MenuCard from '../components/menu/MenuCard.jsx';
-import StatusAlert from '../components/common/StatusAlert.jsx';
 import api from '../services/api.js';
 import { DEMO_NOTES } from '../utils/constants.js';
 
